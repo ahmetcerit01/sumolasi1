@@ -2,6 +2,7 @@
   "expo": {
     "name": "sumolasi-v2",
     "slug": "sumolasi-v2",
+    "scheme": "sumolasi",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
